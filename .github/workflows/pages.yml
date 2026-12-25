@@ -3,8 +3,8 @@ name: Deploy standalone Jan Kalam
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "23,53 * * * *"
+  # Scheduled refresh paused 2026-12-25 while upstream Pendar archive is unavailable.
+  # Restore cron "23,53 * * * *" after upstream verification.
   workflow_dispatch:
 
 permissions:
